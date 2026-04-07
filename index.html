@@ -1,0 +1,2504 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lapo Election | Transformative Election Campaign Tools & Strategy</title>
+    
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Lapo Election | Transformative Election Campaign Tools & Strategy">
+    <meta name="description" content="Empowering election campaigns with AI videos, Health ATMs, and data-driven political strategies. Based in Pune, India, Lapo Election helps candidates win votes.">
+    <meta name="keywords" content="Lapo Election, health atm for election, election campaign tools, political outreach, AI video election, election analytics india, kampain management pune">
+    <meta name="author" content="Lapo Team">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://lapoelection.com/">
+    <meta property="og:title" content="Lapo Election | Transformative Election Campaign Tools & Strategy">
+    <meta property="og:description" content="Empowering election campaigns with AI videos, Health ATMs, and data-driven political strategies. Based in Pune, India.">
+    <meta property="og:image" content="https://lapoelection.com/images/logo.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://lapoelection.com/">
+    <meta property="twitter:title" content="Lapo Election | Transformative Election Campaign Tools & Strategy">
+    <meta property="twitter:description" content="Empowering election campaigns with AI videos, Health ATMs, and data-driven political strategies. Based in Pune, India.">
+    <meta property="twitter:image" content="https://lapoelection.com/images/logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="shortcut icon" type="image/png" href="images/logo.png">
+
+    <!-- PWA -->
+    <link rel="manifest" href="pwa/manifest.json">
+    <meta name="theme-color" content="#6366f1">
+    <link rel="apple-touch-icon" href="images/logo.png">
+
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        :root {
+            --lapo-primary: #6366f1;
+            --lapo-secondary: #ec4899;
+            --lapo-accent: #f59e0b;
+            --lapo-dark: #0F172A;
+            --navbar-height: 100px;
+        }
+
+        /* --- Global Responsive Base & Normalization --- */
+        html { 
+            overflow-x: hidden; 
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(135deg, #f4f7ff 0%, #e0e7ff 100%);
+            padding-top: var(--navbar-height); 
+            min-height: 100vh;
+            perspective: 1000px;
+            overflow-x: hidden;
+            width: 100%;
+            position: relative;
+            margin: 0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        /* Fix Bootstrap horizontal gutter issues */
+        .row {
+            margin-right: 0;
+            margin-left: 0;
+        }
+        .container-fluid {
+            padding-left: 0;
+            padding-right: 0;
+        }
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            padding-right: 15px;
+            padding-left: 15px;
+            margin-right: auto;
+            margin-left: auto;
+        }
+
+        /* --- UIUX Full Animation System --- */
+        @keyframes uiuxFloat {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(1deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+        .uiux-float { animation: uiuxFloat 6s ease-in-out infinite; }
+
+        @keyframes uiuxPulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 15px rgba(99, 102, 241, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+        }
+        .uiux-pulse { animation: uiuxPulse 3s infinite; }
+
+        .hover-lift {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+            filter: drop-shadow(0 15px 30px rgba(99, 102, 241, 0.2));
+        }
+
+        .uiux-card {
+            background: rgba(255, 255, 255, 0.8) !important;
+            backdrop-filter: blur(20px) !important;
+            border: 1px solid rgba(255, 255, 255, 0.3) !important;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05) !important;
+            transition: all 0.4s ease;
+        }
+        .uiux-card:hover {
+            border-color: #6366f1 !important;
+            box-shadow: 0 25px 50px rgba(99, 102, 241, 0.1) !important;
+        }
+
+        .uiux-gradient-bg {
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+        .uiux-gradient-bg::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 200%;
+            background: radial-gradient(circle, rgba(99,102,241,0.03) 0%, transparent 70%);
+            animation: rotateOrb 20s linear infinite;
+        }
+        @keyframes rotateOrb { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+        /* General Section Titles and Responsiveness */
+        .section-title-3d { font-size: 2.8rem; font-weight: 800; color: var(--lapo-dark); margin-bottom: 25px; }
+        .gradient-text { background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .display-4 { font-weight: 900; letter-spacing: -2px; }
+
+        /* --- Media Queries --- */
+        @media (max-width: 1200px) {
+            .display-4 { font-size: 3rem !important; }
+        }
+
+        @media (max-width: 991px) {
+            :root { --navbar-height: 80px; }
+            .section-title-3d { font-size: 2.2rem !important; }
+            .display-4 { font-size: 2.5rem !important; }
+            .hero-section { padding: 100px 0 40px !important; }
+            h1 { font-size: clamp(2rem, 10vw, 2.8rem) !important; padding: 0 10px; }
+            .hero-subtitle { font-size: 1rem !important; padding: 0 20px; line-height: 1.6; }
+            .about-text { font-size: 0.95rem; line-height: 1.6; padding: 0 15px; }
+            .hero-btns { max-width: 85%; }
+            .about-card-3d { height: 300px; margin: 0 15px 30px; }
+        }
+
+        @media (max-width: 768px) {
+            .section-title-3d { font-size: 2rem !important; }
+            .about-section, .products-section, .partner-hub-simple, .campaign-gallery, .get-in-touch-form, .contact-section { 
+                padding: 60px 0 !important; 
+            }
+            .about-card-3d { height: 320px !important; transform: none !important; margin-bottom: 40px; }
+            .hero-btns .btn { width: 100%; margin: 0; }
+        }
+
+        @media (max-width: 576px) {
+            .hero-section { padding: 120px 0 60px !important; }
+            .hero-title { font-size: clamp(1.8rem, 12vw, 2.4rem) !important; }
+            .hero-subtitle { font-size: 0.95rem !important; margin-bottom: 30px !important; }
+            .hero-btns { flex-direction: column !important; gap: 12px !important; width: 100%; padding: 0 15px; }
+            .hero-btns .btn { width: 100% !important; margin: 0 !important; }
+            
+            .section-title-3d { font-size: 1.8rem !important; text-align: center; }
+            .about-text { text-align: center; font-size: 0.95rem !important; }
+            
+            .products-section .display-4, 
+            .campaign-gallery .display-4,
+            .partner-hub-simple .display-4,
+            .products-section [style*="font-size: 4rem"] { 
+                font-size: 1.8rem !important; 
+                letter-spacing: -0.5px !important; 
+            }
+            
+            .about-card-3d { height: 220px; transform: none !important; }
+            .glass-content i { font-size: 2.5rem; }
+            
+            .contact-section h2 { font-size: 1.8rem !important; }
+            .contact-section .p-4 { padding: 20px 15px !important; margin-bottom: 15px !important; }
+        }
+
+        /* Smoke/Fog UI Effect Overlay */
+
+        .smoke-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 100;
+            opacity: 0.4;
+            mix-blend-mode: screen;
+        }
+
+        .smoke-particle {
+            position: absolute;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(255,255,255,0.8) 0%, rgba(255,255,255,0) 70%);
+            border-radius: 50%;
+            filter: blur(50px);
+            animation: drift 20s infinite linear;
+        }
+
+        @keyframes drift {
+            0% { transform: translate(-20%, -20%) scale(1); opacity: 0; }
+            50% { opacity: 0.8; }
+            100% { transform: translate(120%, 120%) scale(1.5); opacity: 0; }
+        }
+
+        /* --- 3D UIUX Colorful Navbar --- */
+        .navbar {
+            height: var(--navbar-height);
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+            background: transparent !important;
+            border: none;
+            display: flex;
+            align-items: center;
+            z-index: 1050;
+        }
+
+        .navbar .container {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px); /* Chrome/Safari support */
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 24px;
+            padding: 10px 25px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            transform-style: preserve-3d;
+            transform: rotateX(10deg) translateY(0);
+            transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        .navbar.scrolled {
+            height: 80px;
+            padding-top: 5px;
+        }
+
+        .navbar.scrolled .container {
+            transform: rotateX(0deg) translateY(5px);
+            background: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+            border-radius: 20px;
+        }
+
+        /* Logo Styling with 3D Pop */
+        .navbar-brand {
+            font-weight: 800;
+            font-size: 1.4rem;
+            color: var(--lapo-dark) !important;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            transform: translateZ(30px);
+            white-space: nowrap;
+        }
+
+        .navbar-brand img {
+            height: 38px;
+            width: auto;
+            filter: drop-shadow(0 10px 15px rgba(99, 102, 241, 0.4));
+            transition: transform 0.3s ease;
+        }
+
+        .navbar-brand:hover img {
+            transform: scale(1.1) rotate(-5deg) translateZ(10px);
+        }
+
+        /* 3D Colorful Nav Links */
+        .nav-link {
+            color: var(--lapo-dark) !important;
+            font-weight: 700;
+            font-size: 0.9rem;
+            margin: 0 4px;
+            padding: 10px 18px !important;
+            border-radius: 14px;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            transform-style: preserve-3d;
+            position: relative;
+        }
+
+        /* Individual link hover effects with 3D Z-lift */
+        .nav-item:nth-child(1) .nav-link:hover { background: #6366f1; color: white !important; transform: translateZ(15px); box-shadow: 0 8px 15px rgba(99, 102, 241, 0.2); }
+        .nav-item:nth-child(2) .nav-link:hover { background: #ec4899; color: white !important; transform: translateZ(15px); box-shadow: 0 8px 15px rgba(236, 72, 153, 0.2); }
+        .nav-item:nth-child(3) .nav-link:hover { background: #f59e0b; color: white !important; transform: translateZ(15px); box-shadow: 0 8px 15px rgba(245, 158, 11, 0.2); }
+        .nav-item:nth-child(4) .nav-link:hover { background: #10b981; color: white !important; transform: translateZ(15px); box-shadow: 0 8px 15px rgba(16, 185, 129, 0.2); }
+        .nav-item:nth-child(5) .nav-link:hover { background: #8b5cf6; color: white !important; transform: translateZ(15px); box-shadow: 0 8px 15px rgba(139, 92, 246, 0.2); }
+        .nav-item:nth-child(6) .nav-link:hover { background: #f43f5e; color: white !important; transform: translateZ(15px); box-shadow: 0 8px 15px rgba(244, 63, 94, 0.2); }
+
+        /* Mobile Adjustments */
+        @media (max-width: 991px) {
+            .navbar { 
+                height: 70px; 
+                padding: 0; 
+                perspective: none;
+            }
+            .navbar .container { 
+                transform: none !important; 
+                border-radius: 15px;
+                margin: 0 10px;
+                padding: 8px 15px;
+                background: rgba(255, 255, 255, 0.98);
+                backdrop-filter: blur(10px);
+                -webkit-backdrop-filter: blur(10px);
+                border: 1px solid rgba(0,0,0,0.08);
+                width: calc(100% - 20px);
+            }
+            .navbar-brand {
+                transform: none !important;
+                font-size: 1.1rem;
+            }
+            .navbar-brand img {
+                height: 30px;
+            }
+            .navbar-toggler {
+                border: none;
+                padding: 5px;
+                color: var(--lapo-dark);
+                font-size: 1.2rem;
+            }
+            .navbar-collapse {
+                background: white;
+                margin-top: 10px;
+                padding: 15px;
+                border-radius: 20px;
+                border: 1px solid rgba(0,0,0,0.1);
+                box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+                position: absolute;
+                top: 100%;
+                left: 10px;
+                right: 10px;
+                width: auto;
+            }
+            .nav-link { 
+                margin: 6px 0; 
+                padding: 12px 20px !important;
+                border-radius: 12px;
+                background: #f1f5f9;
+                font-weight: 600;
+            }
+        }
+
+        /* --- UIUX Full Animation System --- */
+        @media (max-width: 576px) {
+            .navbar-brand { font-size: 1rem; }
+            .navbar-brand img { height: 28px; }
+            .nav-link { font-size: 0.85rem; padding: 10px 15px !important; }
+            .navbar-collapse { padding: 10px; margin-top: 5px; }
+        }
+
+        /* --- UIUX Full Animation System --- */
+        /* Float Animation */
+        @keyframes uiuxFloat {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(1deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        .uiux-float {
+            animation: uiuxFloat 6s ease-in-out infinite;
+        }
+
+        /* Pulse Animation */
+        @keyframes uiuxPulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.4); }
+            70% { transform: scale(1.03); box-shadow: 0 0 0 15px rgba(99, 102, 241, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(99, 102, 241, 0); }
+        }
+
+        .uiux-pulse {
+            animation: uiuxPulse 3s infinite;
+        }
+
+        /* Modern Hover Effects */
+        .hover-lift {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-8px) scale(1.02);
+            filter: drop-shadow(0 15px 30px rgba(99, 102, 241, 0.2));
+        }
+
+        .uiux-card {
+            background: rgba(255, 255, 255, 0.8) !important;
+            backdrop-filter: blur(20px) !important;
+            border: 1px solid rgba(255, 255, 255, 0.3) !important;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.05) !important;
+            transition: all 0.4s ease;
+        }
+
+        .uiux-card:hover {
+            border-color: #6366f1 !important;
+            box-shadow: 0 25px 50px rgba(99, 102, 241, 0.1) !important;
+        }
+
+        .uiux-gradient-bg {
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .uiux-gradient-bg::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(99,102,241,0.03) 0%, transparent 70%);
+            animation: rotateOrb 20s linear infinite;
+        }
+
+        @keyframes rotateOrb {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        @media (max-width: 991px) {
+            .hero-section { padding: 100px 0 40px; }
+            h1 { font-size: clamp(2rem, 10vw, 2.8rem) !important; padding: 0 10px; }
+            .hero-subtitle { font-size: 1rem !important; padding: 0 20px; line-height: 1.6; }
+            .section-title-3d { font-size: 2.2rem !important; }
+            .about-text { font-size: 0.95rem; line-height: 1.6; padding: 0 15px; }
+            .hero-btns {
+                max-width: 85%;
+            }
+            .about-card-3d { 
+                height: 300px; 
+                margin: 0 15px 30px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero-section { padding: 120px 0 60px !important; }
+            .hero-title { font-size: clamp(1.8rem, 12vw, 2.4rem) !important; }
+            .hero-subtitle { font-size: 0.95rem !important; margin-bottom: 30px !important; }
+            .navbar-brand { font-size: 1rem; }
+            .navbar-brand img { height: 28px; }
+            .nav-link { font-size: 0.85rem; padding: 10px 15px !important; }
+            .navbar-collapse { padding: 10px; margin-top: 5px; }
+            .hero-btns { max-width: 100%; padding: 0 10px; align-items: stretch !important; }
+            .about-card-3d { height: 220px; transform: none !important; }
+            .glass-content i { font-size: 2.5rem; }
+            .section-title-3d { font-size: 1.8rem !important; text-align: center; }
+            .about-text { text-align: center; }
+        }
+
+        /* Responsive Fixes for Inline Styles */
+        @media (max-width: 991px) {
+            .products-section [style*="font-size: 4rem"] {
+                font-size: clamp(2rem, 8vw, 2.8rem) !important;
+            }
+            .partner-hub-section [style*="font-size: 3.5rem"],
+            .campaign-gallery [style*="font-size: 4rem"],
+            .contact-section [style*="font-size: 3rem"] {
+                font-size: clamp(1.8rem, 8vw, 2.5rem) !important;
+            }
+            .partner-hub-section .row.g-5 > div,
+            .contact-section .row.g-5 > div,
+            .get-in-touch-form .row.justify-content-center > div {
+                margin-bottom: 30px;
+            }
+        }
+
+        @media (max-width: 768px) {
+             .partner-hub-section [style*="padding: 100px 0"],
+             .products-section [style*="padding: 120px 0"],
+             .campaign-gallery [style*="padding: 120px 0"],
+             .get-in-touch-form [style*="padding: 100px 0"],
+             .contact-section [style*="padding: 100px 0"] {
+                padding: 60px 0 !important;
+            }
+            .partner-hub-section [style*="padding: 80px 40px"],
+            .campaign-gallery [style*="padding: 80px 40px"] {
+                padding: 40px 20px !important;
+            }
+            .contact-section [style*="padding: 50px"] {
+                padding: 30px 20px !important;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-btns {
+                gap: 10px !important;
+            }
+            .btn-primary-custom, .btn-secondary-custom, .btn-outline-custom {
+                padding: 12px 20px !important;
+                font-size: 0.9rem !important;
+            }
+            .products-section [style*="padding: 40px"] {
+                padding: 25px !important;
+            }
+
+            /* Fix contact section spacing and alignment */
+            .contact-section [style*="padding: 50px"] {
+                padding: 30px 15px !important;
+                border-radius: 25px !important;
+            }
+            .contact-section .col-md-5 {
+                order: 2;
+                text-align: center;
+            }
+            .contact-section .col-md-7 {
+                order: 1;
+                margin-bottom: 20px;
+            }
+            .contact-section [style*="height: 450px"] {
+                height: 250px !important;
+                border-radius: 20px !important;
+            }
+            .contact-section .p-4 {
+                padding: 1.25rem !important;
+                margin-bottom: 1rem !important;
+                text-align: left;
+            }
+            .contact-section .d-flex.align-items-center {
+                flex-direction: column;
+                text-align: center;
+                gap: 10px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="smoke-overlay">
+        <div class="smoke-particle" style="top: 10%; left: 5%; animation-delay: 0s;"></div>
+        <div class="smoke-particle" style="top: 40%; left: -10%; animation-delay: -5s; width: 800px; height: 800px;"></div>
+        <div class="smoke-particle" style="top: 70%; left: 0%; animation-delay: -10s;"></div>
+    </div>
+
+    <div class="bg-shape shape-1"></div>
+    <div class="bg-shape shape-2"></div>
+
+    <!-- BOOTSTRAP NAVBAR -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <!-- Brand Logo -->
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+                <img src="images/logo.png" alt="Lapo Logo">
+                <span style="display: inline !important;">Lapo <span style="color: var(--lapo-primary) !important; display: inline !important;">Election</span></span>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fa-solid fa-bars-staggered toggler-icon"></i>
+            </button>
+
+            <!-- Navigation Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#products">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#partner-hub">Distributor</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#campaign-gallery">Gallery</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">Contact</a>
+                </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION WITH ANIMATED ELECTION BACKGROUND -->
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            <h1 class="hero-title">Empowering <span class="highlight">Election</span> Campaigns</h1>
+            <p class="hero-subtitle">Transform political outreach with innovative tools like Health ATMs, AI videos, and more, designed to win votes across India.</p>
+            
+            <div class="hero-btns">
+                <a href="#products" class="btn btn-primary-custom">Explore Products</a>
+                <a href="#contact" class="btn btn-secondary-custom">Schedule Demo</a>
+                <a href="#about" class="btn btn-outline-custom">Learn More</a>
+            </div>
+        </div>
+
+        <!-- 3D ANIMATED BACKGROUND ELEMENTS -->
+        <div class="vote-particles">
+            <div class="particle p1"><i class="fa-solid fa-check"></i></div>
+            <div class="particle p2"><i class="fa-solid fa-flag"></i></div>
+            <div class="particle p3"><i class="fa-solid fa-users"></i></div>
+            <div class="particle p4"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="particle p5"><i class="fa-solid fa-bolt"></i></div>
+        </div>
+    </section>
+
+    <style>
+        .hero-section {
+            padding: 160px 0 100px;
+            position: relative;
+            overflow: hidden;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+        }
+        .hero-title {
+            font-size: clamp(2.5rem, 8vw, 4.5rem);
+            font-weight: 800;
+            color: var(--lapo-dark);
+            line-height: 1.1;
+            margin-bottom: 25px;
+            transform: translateZ(50px);
+        }
+        .hero-title .highlight {
+            background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 3vw, 1.4rem);
+            color: #64748b;
+            max-width: 800px;
+            margin: 0 auto 45px;
+            font-weight: 500;
+        }
+        .hero-btns {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        @media (max-width: 576px) {
+            .hero-btns {
+                flex-direction: column;
+                align-items: stretch;
+                padding: 0 20px;
+            }
+            .hero-btns .btn {
+                width: 100%;
+                margin: 0;
+            }
+        }
+
+        @media (max-width: 991px) {
+            .hero-btns {
+                grid-template-columns: 1fr;
+                max-width: 400px;
+                margin: 0 auto;
+            }
+        }
+
+        .btn-primary-custom {
+            background: var(--lapo-primary);
+            color: white !important;
+            padding: 15px 35px;
+            border-radius: 15px;
+            font-weight: 800;
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+            transition: all 0.3s ease;
+        }
+        .btn-secondary-custom {
+            background: var(--lapo-secondary);
+            color: white !important;
+            padding: 15px 35px;
+            border-radius: 15px;
+            font-weight: 800;
+            box-shadow: 0 10px 20px rgba(236, 72, 153, 0.3);
+            transition: all 0.3s ease;
+        }
+        .btn-outline-custom {
+            background: white;
+            color: var(--lapo-dark) !important;
+            padding: 15px 35px;
+            border-radius: 15px;
+            font-weight: 800;
+            border: 2px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        .btn:hover { transform: translateY(-5px); }
+
+        /* VOTE PARTICLES ANIMATION */
+        .vote-particles { position: absolute; width: 100%; height: 100%; top: 0; left: 0; z-index: -1; pointer-events: none; }
+        .particle {
+            position: absolute;
+            font-size: 2rem;
+            opacity: 0.15;
+            animation: float-vote 15s infinite linear;
+            color: var(--lapo-primary);
+        }
+        .p1 { top: 20%; left: 10%; animation-duration: 18s; }
+        .p2 { top: 60%; left: 85%; animation-duration: 22s; color: var(--lapo-secondary); }
+        .p3 { top: 80%; left: 15%; animation-duration: 25s; }
+        .p4 { top: 15%; left: 75%; animation-duration: 20s; color: var(--lapo-accent); }
+        .p5 { top: 50%; left: 5%; animation-duration: 28s; }
+
+        @keyframes float-vote {
+            0% { transform: translateY(0) rotate(0deg) scale(1); }
+            50% { transform: translateY(-100px) rotate(180deg) scale(1.2); }
+            100% { transform: translateY(0) rotate(360deg) scale(1); }
+        }
+
+        @media (max-width: 768px) {
+            .hero-section { padding-top: 120px; }
+            .hero-btns .btn { width: 100%; margin: 0; }
+        }
+    </style>
+
+    <!-- ABOUT SECTION WITH 3D GLASS CARD -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- 3D Graphic Side -->
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <div class="about-card-3d">
+                        <div class="glass-content">
+                            <i class="fa-solid fa-earth-asia"></i>
+                            <div class="badge-pune">Based in Pune, India</div>
+                        </div>
+                        <div class="floating-icons">
+                            <div class="icon-blob"><i class="fa-solid fa-microchip"></i></div>
+                            <div class="icon-blob secondary"><i class="fa-solid fa-chart-line"></i></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Text Content Side -->
+                <div class="col-lg-6 px-lg-5">
+                    <h2 class="section-title-3d">About <span class="gradient-text">Lapo Election</span></h2>
+                    <p class="about-text">Lapo Election, based in Pune, India, pioneers tech-driven campaign strategies. We specialize in connecting candidates with voters through innovative tools and analytics, ensuring impactful outreach across rural and urban areas.</p>
+                    <p class="about-text">Our solutions, trusted in multi-state campaigns, include Health ATMs, AI-powered videos, and real-time voter analytics, all backed by expert leadership and scalable technology.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .about-section {
+            padding: 100px 0;
+            background: #ffffff;
+            overflow: hidden;
+        }
+        .about-card-3d {
+            position: relative;
+            height: 400px;
+            background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+            border-radius: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transform-style: preserve-3d;
+            transform: perspective(1000px) rotateY(-10deg);
+            transition: all 0.5s ease;
+            box-shadow: 0 30px 60px rgba(99, 102, 241, 0.2);
+        }
+        .about-card-3d:hover {
+            transform: perspective(1000px) rotateY(0deg) scale(1.02);
+        }
+        .glass-content {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(15px);
+            padding: 40px;
+            border-radius: 30px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            text-align: center;
+            transform: translateZ(50px);
+            color: white;
+        }
+        .glass-content i { font-size: 5rem; margin-bottom: 20px; }
+        .badge-pune {
+            background: white;
+            color: var(--lapo-dark);
+            padding: 8px 20px;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 0.9rem;
+        }
+        .floating-icons .icon-blob {
+            position: absolute;
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--lapo-primary);
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            top: -20px;
+            right: -20px;
+            transform: translateZ(80px);
+            animation: float 4s infinite ease-in-out;
+        }
+        .icon-blob.secondary {
+            top: auto;
+            bottom: -30px;
+            left: -30px;
+            color: var(--lapo-secondary);
+            animation-delay: -2s;
+        }
+        .section-title-3d {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: var(--lapo-dark);
+            margin-bottom: 25px;
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .about-text {
+            font-size: 1.1rem;
+            color: #64748b;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+        .stats-row { display: flex; gap: 40px; margin-top: 30px; }
+        .stat-num {
+            display: block;
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--lapo-dark);
+        }
+        .stat-label { color: #94a3b8; font-weight: 600; font-size: 0.9rem; text-transform: uppercase; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0) translateZ(80px); }
+            50% { transform: translateY(-20px) translateZ(80px); }
+        }
+
+        /* Removed statistics row as requested */
+    </style>
+
+    <!-- PRODUCTS SECTION -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <div class="text-center mb-5 pb-4">
+                <span class="product-tag">Our Products</span>
+                <h2 class="display-4 product-title">Innovative <span class="gradient-text">Campaign Tools</span></h2>
+                <p class="section-subtitle">Discover our innovative tools designed to enhance election campaigns and engage voters effectively.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Health ATM -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: var(--lapo-primary);">
+                        <div class="product-icon" style="background: rgba(99, 102, 241, 0.1); color: var(--lapo-primary);"><i class="fa-solid fa-heart-pulse"></i></div>
+                        <h3 class="product-card-title">Health ATM</h3>
+                        <p class="product-card-text">Deploy at rallies for free health checkups (66 parameters). Builds trust and captures voter data ethically.</p>
+                    </div>
+                </div>
+
+                <!-- Digital Displays -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: var(--lapo-secondary);">
+                        <div class="product-icon" style="background: rgba(236, 72, 153, 0.1); color: var(--lapo-secondary);"><i class="fa-solid fa-tv"></i></div>
+                        <h3 class="product-card-title">Digital Displays</h3>
+                        <p class="product-card-text">Dynamic campaign videos in high-traffic areas. Available in 32” to 75” LED, weatherproof.</p>
+                    </div>
+                </div>
+
+                <!-- Photo Booth -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: var(--lapo-accent);">
+                        <div class="product-icon" style="background: rgba(245, 158, 11, 0.1); color: var(--lapo-accent);"><i class="fa-solid fa-camera-retro"></i></div>
+                        <h3 class="product-card-title">Photo Booth</h3>
+                        <p class="product-card-text">Create viral moments with branded photo frames and hashtags.</p>
+                    </div>
+                </div>
+
+                <!-- Coffee Machine -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: #10b981;">
+                        <div class="product-icon" style="background: rgba(16, 185, 129, 0.1); color: #10b981;"><i class="fa-solid fa-mug-hot"></i></div>
+                        <h3 class="product-card-title">Coffee Machine</h3>
+                        <p class="product-card-text">Serve branded coffee cups with QR codes linking to campaign videos.</p>
+                    </div>
+                </div>
+
+                <!-- Bluetooth Printer -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: #8b5cf6;">
+                        <div class="product-icon" style="background: rgba(139, 92, 246, 0.1); color: #8b5cf6;"><i class="fa-solid fa-print"></i></div>
+                        <h3 class="product-card-title">Bluetooth Printer</h3>
+                        <p class="product-card-text">Instantly print voter slips, coupons, or feedback forms on the go.</p>
+                    </div>
+                </div>
+
+                <!-- Display Balloon -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: #f59e0b;">
+                        <div class="product-icon" style="background: rgba(245, 158, 11, 0.1); color: #f59e0b;"><i class="fa-solid fa-circle-dot"></i></div>
+                        <h3 class="product-card-title">Display Balloon</h3>
+                        <p class="product-card-text">High-visibility branding for rallies with LED messages.</p>
+                    </div>
+                </div>
+
+                <!-- Electric Vehicle -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: var(--lapo-secondary);">
+                        <div class="product-icon" style="background: rgba(236, 72, 153, 0.1); color: var(--lapo-secondary);"><i class="fa-solid fa-car-side"></i></div>
+                        <h3 class="product-card-title">Electric Vehicle</h3>
+                        <p class="product-card-text">Eco-friendly mobile campaign unit for Health ATMs and displays.</p>
+                    </div>
+                </div>
+
+                <!-- AI Videos -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: var(--lapo-primary);">
+                        <div class="product-icon" style="background: rgba(99, 102, 241, 0.1); color: var(--lapo-primary);"><i class="fa-solid fa-robot"></i></div>
+                        <h3 class="product-card-title">AI Videos</h3>
+                        <p class="product-card-text">Personalized videos with face morphing and regional dialects.</p>
+                    </div>
+                </div>
+
+                <!-- Analytics Tools -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="product-card" style="--card-border: #0ea5e9;">
+                        <div class="product-icon" style="background: rgba(14, 165, 233, 0.1); color: #0ea5e9;"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3 class="product-card-title">Analytics Tools</h3>
+                        <p class="product-card-text">Voter sentiment analysis, booth-level heatmaps, and dashboards.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .products-section { padding: 120px 0; background: #f8fafc; position: relative; }
+        .product-tag { color: var(--lapo-primary); font-weight: 800; letter-spacing: 3px; font-size: 0.9rem; text-transform: uppercase; }
+        .product-title { margin: 20px 0; color: var(--lapo-dark); }
+        .section-subtitle { font-size: 1.25rem; color: #64748b; max-width: 700px; margin: 0 auto; }
+        .product-card { 
+            background: #fff; padding: 40px; border-radius: 35px; border: 1px solid #f1f5f9; 
+            box-shadow: 0 15px 35px rgba(0,0,0,0.03); transition: all 0.4s ease; height: 100%;
+        }
+        .product-card:hover { transform: translateY(-15px); border-color: var(--card-border); }
+        .product-icon { width: 70px; height: 70px; border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin-bottom: 30px; }
+        .product-card-title { font-weight: 800; font-size: 1.5rem; margin-bottom: 20px; color: var(--lapo-dark); }
+        .product-card-text { color: #64748b; line-height: 1.7; margin-bottom: 0; }
+
+        @media (max-width: 991px) {
+            .section-subtitle { font-size: 1.1rem; padding: 0 15px; }
+            .product-card { padding: 30px 20px; }
+        }
+    </style>
+
+    <!-- PARTNER HUB SECTION -->
+    <!-- PARTNER HUB SECTION (Simple Modern UI) -->
+    <section id="partner-hub" class="partner-hub-simple uiux-gradient-bg" style="padding: 100px 0; position: relative; overflow: hidden;">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-lg-6 uiux-float">
+                    <div class="pe-lg-5">
+                        <span class="badge px-3 py-2 rounded-pill mb-3 uiux-pulse" style="background: rgba(99, 102, 241, 0.1); color: #6366f1; font-weight: 700;">PARTNER PROGRAM</span>
+                        <h2 class="display-4 fw-800 mb-4" style="color: #0F172A; letter-spacing: -1.2px;">Join Our <span class="uiux-gradient-text" style="background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Distributor Network</span></h2>
+                        <p class="text-secondary fs-5 mb-5" style="line-height: 1.7;">Partner with Lapo Election to bring cutting-edge campaign tools to your district. Enjoy exclusive rights, high margins, and comprehensive support.</p>
+                        
+                        <div class="row g-4 mb-5">
+                            <div class="col-sm-6 hover-lift">
+                                <div class="d-flex align-items-center gap-3 p-3 rounded-4 bg-white shadow-sm border border-light">
+                                    <div style="width: 50px; height: 50px; background: #f1f5f9; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #6366f1;">
+                                        <i class="fa-solid fa-crown fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0 fw-800" style="color: #0F172A;">Exclusive Rights</h6>
+                                        <small class="text-muted">Regional control</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 hover-lift">
+                                <div class="d-flex align-items-center gap-3 p-3 rounded-4 bg-white shadow-sm border border-light">
+                                    <div style="width: 50px; height: 50px; background: #f1f5f9; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #ec4899;">
+                                        <i class="fa-solid fa-chart-line fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0 fw-800" style="color: #0F172A;">High Margins</h6>
+                                        <small class="text-muted">Max profitability</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 hover-lift">
+                                <div class="d-flex align-items-center gap-3 p-3 rounded-4 bg-white shadow-sm border border-light">
+                                    <div style="width: 50px; height: 50px; background: #f1f5f9; border-radius: 12px; display: flex; flex-shrink: 0; align-items: center; justify-content: center; color: #f59e0b;">
+                                        <i class="fa-solid fa-headset fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0 fw-800" style="color: #0F172A; font-size: 0.9rem;">Expert Support</h6>
+                                        <small class="text-muted">Dedicated help</small>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-6 hover-lift">
+                                <div class="d-flex align-items-center gap-3 p-3 rounded-4 bg-white shadow-sm border border-light">
+                                    <div style="width: 50px; height: 50px; background: #f1f5f9; border-radius: 12px; display: flex; flex-shrink: 0; align-items: center; justify-content: center; color: #10b981;">
+                                        <i class="fa-solid fa-map-location-dot fs-5"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0 fw-800" style="color: #0F172A; font-size: 0.9rem;">State Support</h6>
+                                        <small class="text-muted">Coordination</small>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="p-5 rounded-5 uiux-card shadow-4d border-0 hover-lift">
+                        <h3 class="fw-800 mb-4 uiux-gradient-text" style="color: #0F172A; background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Apply for Partnership</h3>
+                        <form class="row g-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-700 small text-uppercase" style="letter-spacing: 1px; color: #64748b;">Your Name</label>
+                                <input type="text" class="form-control p-3 rounded-3" placeholder="John Doe" style="background: #f1f5f9; border: 1px solid #e2e8f0; font-weight: 500;">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-700 small text-uppercase" style="letter-spacing: 1px; color: #64748b;">CONTACT NUMBER</label>
+                                <input type="tel" class="form-control p-3 rounded-3" placeholder="+91-0000000000" style="background: #f1f5f9; border: 1px solid #e2e8f0; font-weight: 500;">
+                            </div>
+                        <div class="col-12 search-district-wrapper">
+                                <label class="form-label fw-700 small text-uppercase" style="letter-spacing: 1px; color: #64748b;">Select Your District</label>
+                                <input type="text" id="partnerDistrictSearch" class="form-control p-3 rounded-3" placeholder="Enter your district name" style="background: #f1f5f9; border: 1px solid #e2e8f0; font-weight: 500;">
+                                <div id="partnerDistrictList" class="district-dropdown-container">
+                                    <div class="district-option">Pune</div>
+                                    <div class="district-option">Mumbai</div>
+                                    <div class="district-option">Nagpur</div>
+                                    <div class="district-option">Nashik</div>
+                                    <div class="district-option">Thane</div>
+                                    <div class="no-results" style="display: none; padding: 10px; color: #94a3b8;">No districts found</div>
+                                </div>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-700 small text-uppercase" style="letter-spacing: 1px; color: #64748b;">ELECTION BACKGROUND</label>
+                                <input type="text" class="form-control p-3 rounded-3" placeholder="Enter Your Election Background" style="background: #f1f5f9; border: 1px solid #e2e8f0; font-weight: 500;">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-700 small text-uppercase" style="letter-spacing: 1px; color: #64748b;">Preferred Products</label>
+                                <input type="text" class="form-control p-3 rounded-3" placeholder="Specify products you are interested in" style="background: #f1f5f9; border: 1px solid #e2e8f0; font-weight: 500;">
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn w-100 py-3 rounded-3 fw-800 text-white shadow-lg uiux-pulse" style="background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); border: none; letter-spacing: 1px;">SUBMIT APPLICATION</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <style>
+        .partner-hub-section {
+            padding: 100px 0;
+            background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+            position: relative;
+        }
+
+        .partner-glass-card {
+            background: white;
+            border-radius: 60px;
+            padding: 80px 60px;
+            box-shadow: 0 40px 100px rgba(99, 102, 241, 0.08);
+            border: 1px solid rgba(99, 102, 241, 0.1);
+        }
+
+        .partner-badge-ui {
+            display: inline-block;
+            background: rgba(99, 102, 241, 0.1);
+            color: #6366f1;
+            padding: 8px 24px;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(99, 102, 241, 0.2);
+        }
+
+        .partner-title {
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .partner-text {
+            font-size: 1.15rem;
+            color: #64748b;
+            margin-bottom: 40px;
+            max-width: 500px;
+        }
+
+        .partner-features-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .p-feat-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .p-feat-icon {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+
+        .p-feat-text strong { display: block; color: #1e293b; font-size: 1rem; }
+        .p-feat-text span { font-size: 0.85rem; color: #94a3b8; }
+
+        /* District Dropdown Styles */
+        .search-district-wrapper {
+            position: relative;
+        }
+
+        .district-dropdown-container {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            z-index: 1000;
+            max-height: 250px;
+            overflow-y: auto;
+            display: none;
+            border: 1px solid #e2e8f0;
+            margin-top: 5px;
+        }
+
+        .district-dropdown-container.show {
+            display: block;
+        }
+
+        .district-option {
+            padding: 12px 20px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        .district-option:hover {
+            background: #f1f5f9;
+            color: var(--lapo-primary);
+        }
+
+        /* Full Responsive Overrides */
+        @media (max-width: 991px) {
+            :root { --navbar-height: 80px; }
+            .section-title-3d { font-size: 2.2rem; }
+            .display-4 { font-size: 2.5rem; }
+            .products-section h2 { font-size: 2.8rem !important; }
+        }
+
+        @media (max-width: 768px) {
+            .partner-hub-simple { padding: 60px 0 !important; }
+            .uiux-float { animation: none; }
+            .stats-row { flex-direction: column; gap: 20px; }
+            .products-section { padding: 80px 0 !important; }
+            .products-section .text-center h2 { font-size: 2.2rem !important; }
+            .partner-title { font-size: 2rem !important; }
+            .glass-card-about { transform: none !important; }
+        }
+
+        @media (max-width: 576px) {
+            .display-4 { font-size: 1.8rem !important; }
+            .products-section .text-center h2 { font-size: 1.8rem !important; }
+            .products-section p { font-size: 1rem !important; }
+            .hero-btns { flex-direction: column; width: 100%; }
+            .hero-btns .btn { width: 100%; margin-bottom: 10px; }
+            .contact-info-card { padding: 20px !important; }
+            iframe { height: 300px !important; }
+        }
+
+        /* Application Form Card */
+        .apply-card-ui {
+            background: #f1f5f9;
+            padding: 45px;
+            border-radius: 45px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .apply-card-ui h3 {
+            font-weight: 800;
+            font-size: 1.8rem;
+            margin-bottom: 30px;
+            color: #1e293b;
+        }
+
+        .partner-compact-form .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .input-container {
+            position: relative;
+            margin-bottom: 15px;
+        }
+
+        .input-container i, .search-district-wrapper i {
+            position: absolute;
+            left: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #6366f1;
+            font-size: 1rem;
+        }
+
+        .input-container input, .search-district-wrapper input {
+            width: 100%;
+            padding: 16px 20px 16px 50px;
+            border-radius: 20px;
+            border: 2px solid transparent;
+            background: white;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .input-container input:focus, .search-district-wrapper input:focus {
+            outline: none;
+            border-color: #6366f1;
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.1);
+        }
+
+        .search-district-wrapper { position: relative; margin-bottom: 15px; }
+
+        .district-dropdown {
+            position: absolute;
+            top: calc(100% + 5px);
+            left: 0;
+            right: 0;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            max-height: 250px;
+            overflow-y: auto;
+            z-index: 100;
+            display: none;
+            padding: 10px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .district-dropdown.show { display: block; animation: dropdownFade 0.3s ease; }
+
+        @keyframes dropdownFade {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .btn-submit-partner {
+            width: 100%;
+            padding: 18px;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            color: white;
+            font-weight: 800;
+            border: none;
+            box-shadow: 0 15px 30px rgba(99, 102, 241, 0.3);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            margin-top: 10px;
+        }
+
+        .btn-submit-partner:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(236, 72, 153, 0.4);
+        }
+
+        @media (max-width: 991px) {
+            .partner-glass-card { padding: 40px 20px; border-radius: 30px; }
+            .partner-features-list { grid-template-columns: 1fr; gap: 15px; }
+            .partner-compact-form .form-row { grid-template-columns: 1fr; gap: 0; }
+            .apply-card-ui h3 { font-size: 1.5rem; text-align: center; }
+        }
+
+        @media (max-width: 576px) {
+            .partner-glass-card { padding: 30px 15px; }
+            .apply-card-ui { padding: 30px 20px; }
+            .input-container input, .search-district-wrapper input { padding: 14px 15px 14px 45px; font-size: 0.9rem; }
+            .input-container i, .search-district-wrapper i { left: 15px; }
+        }
+    </style>
+
+    <style>
+        .products-section { padding: 100px 0; background: #ffffff; position: relative; overflow: hidden; }
+        .products-subtitle { font-size: 1.1rem; color: #64748b; max-width: 600px; margin: 0 auto 50px; }
+        
+        .product-card-3d {
+            background: white;
+            padding: 40px 30px;
+            border-radius: 35px;
+            text-align: center;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.04);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid rgba(0,0,0,0.05);
+            height: 100%;
+            position: relative;
+            z-index: 1;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .product-card-3d:hover {
+            transform: translateY(-15px) rotateX(5deg) scale(1.02);
+            box-shadow: 0 30px 60px rgba(99, 102, 241, 0.15);
+            border-color: rgba(99, 102, 241, 0.2);
+        }
+
+        .card-icon-wrapper {
+            width: 80px;
+            height: 80px;
+            border-radius: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+            color: white;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+            transition: transform 0.5s ease;
+        }
+
+        .product-card-3d:hover .card-icon-wrapper { transform: rotateY(360deg) scale(1.1); }
+
+        /* Diverse Colorful Icon Gradients */
+        .card-icon-wrapper.p1 { background: linear-gradient(135deg, #6366f1, #8b5cf6); }
+        .card-icon-wrapper.p2 { background: linear-gradient(135deg, #ec4899, #f43f5e); }
+        .card-icon-wrapper.p3 { background: linear-gradient(135deg, #f59e0b, #fbbf24); }
+        .card-icon-wrapper.p4 { background: linear-gradient(135deg, #10b981, #34d399); }
+        .card-icon-wrapper.p5 { background: linear-gradient(135deg, #06b6d4, #22d3ee); }
+        .card-icon-wrapper.p6 { background: linear-gradient(135deg, #8b5cf6, #d946ef); }
+
+        .product-card-3d h3 { font-weight: 800; font-size: 1.4rem; color: var(--lapo-dark); margin-bottom: 15px; }
+        .product-card-3d p { color: #64748b; font-size: 0.95rem; line-height: 1.6; margin: 0; }
+
+        .card-glow {
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(99, 102, 241, 0.05), transparent 70%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            pointer-events: none;
+        }
+
+        .product-card-3d:hover .card-glow { opacity: 1; }
+
+        @media (max-width: 991px) {
+            .products-section { padding: 60px 0; }
+            .product-card-3d { padding: 30px 20px; border-radius: 25px; }
+            .card-icon-wrapper { width: 65px; height: 65px; font-size: 1.6rem; margin-bottom: 20px; }
+            .product-card-3d h3 { font-size: 1.25rem; }
+            .products-subtitle { font-size: 1rem; margin-bottom: 40px; }
+        }
+
+        @media (max-width: 576px) {
+            .products-section { padding: 50px 0; }
+            .product-card-3d { padding: 25px 15px; }
+            .card-icon-wrapper { width: 55px; height: 55px; font-size: 1.4rem; border-radius: 18px; }
+        }
+
+        /* --- Distributor Section with Sprite-like Layout --- */
+        .distributor-section {
+            padding: 100px 0;
+            background: linear-gradient(to bottom, #ffffff, #f1f5f9);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .distributor-sprite-container {
+            background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+            border-radius: 50px;
+            padding: 80px 60px;
+            position: relative;
+            color: white;
+            box-shadow: 0 40px 80px rgba(99, 102, 241, 0.25);
+            transform-style: preserve-3d;
+            z-index: 1;
+        }
+
+        .distributor-sprite-container::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: url('https://www.transparenttextures.com/patterns/cubes.png');
+            opacity: 0.1;
+            border-radius: 50px;
+        }
+
+        .distributor-badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 8px 24px;
+            border-radius: 100px;
+            font-weight: 800;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .distributor-content h2 {
+            font-size: clamp(2rem, 5vw, 3.5rem);
+            font-weight: 800;
+            line-height: 1.1;
+            margin-bottom: 25px;
+            text-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .distributor-content p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 40px;
+            max-width: 550px;
+            line-height: 1.8;
+        }
+
+        .distributor-form-wrapper {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            padding: 40px;
+            border-radius: 40px;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+            transform: translateZ(30px);
+            color: var(--lapo-dark);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+        }
+
+        /* Landscape Form Layout */
+        .landscape-form {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .landscape-form .full-width {
+            grid-column: span 2;
+        }
+
+        .distributor-form-wrapper h3 {
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-size: 1.8rem;
+            margin-bottom: 30px !important;
+        }
+
+        .input-group-custom {
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        .input-group-custom input, .form-control-minimal {
+            width: 100%;
+            padding: 15px 20px;
+            border-radius: 16px;
+            border: 2px solid rgba(0,0,0,0.05) !important;
+            background: rgba(248, 250, 252, 0.8);
+            font-weight: 600;
+            font-size: 0.9rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: none !important;
+        }
+
+        .input-group-custom input:focus, .form-control-minimal:focus {
+            outline: none;
+            border-color: #6366f1 !important;
+            background: white;
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.1) !important;
+            transform: translateY(-2px);
+        }
+
+        .btn-distributor-apply {
+            width: 100%;
+            padding: 16px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            color: white;
+            font-weight: 800;
+            font-size: 1rem;
+            border: none;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.3);
+            margin-top: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn-distributor-apply:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 20px 40px rgba(236, 72, 153, 0.4);
+        }
+
+        /* Searchable Dropdown UIUX */
+        .search-dropdown-wrapper { position: relative; }
+        .district-results-list, .district-dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+            margin-top: 8px;
+            max-height: 250px;
+            overflow-y: auto;
+            z-index: 100;
+            display: none;
+            border: 1px solid rgba(0,0,0,0.05);
+            padding: 8px;
+        }
+        .district-results-list.show, .district-dropdown.show { display: block; animation: slideDown 0.3s ease; }
+        
+        .district-option {
+            padding: 12px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--lapo-dark);
+            transition: all 0.2s ease;
+            margin-bottom: 4px;
+        }
+
+        /* Colorful Hover States */
+        .district-option:nth-child(3n+1):hover { background: rgba(99, 102, 241, 0.1); color: #6366f1; }
+        .district-option:nth-child(3n+2):hover { background: rgba(236, 72, 153, 0.1); color: #ec4899; }
+        .district-option:nth-child(3n):hover { background: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+        
+        .district-category, .district-cat {
+            padding: 10px 20px 5px;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #94a3b8;
+            font-weight: 800;
+        }
+
+        .no-results {
+            padding: 20px;
+            text-align: center;
+            color: #64748b;
+        }
+        
+        .btn-add-custom {
+            margin-top: 10px;
+            width: 100%;
+            padding: 10px;
+            border-radius: 10px;
+            border: 2px dashed #cbd5e1;
+            background: transparent;
+            color: #64748b;
+            font-weight: 700;
+            font-size: 0.85rem;
+            transition: all 0.3s ease;
+        }
+        .btn-add-custom:hover {
+            border-color: var(--lapo-primary);
+            color: var(--lapo-primary);
+            background: rgba(99, 102, 241, 0.05);
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translateY(-10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 991px) {
+            .distributor-form-wrapper { padding: 30px 20px; border-radius: 30px; }
+            .btn-distributor-apply { padding: 14px; font-size: 0.9rem; }
+            .distributor-content h2 { font-size: 2.5rem; text-align: center; }
+            .distributor-content p { font-size: 1rem; text-align: center; }
+        }
+
+        @media (max-width: 576px) {
+            .distributor-sprite-container { padding: 40px 15px; border-radius: 25px; margin: 0 5px; }
+            .distributor-form-wrapper { padding: 25px 15px; border-radius: 20px; }
+            .distributor-form-wrapper h3 { font-size: 1.5rem; text-align: center; margin-bottom: 20px !important; }
+            .input-group-custom input { padding: 12px 15px; border-radius: 12px; }
+            .distributor-badge { padding: 6px 15px; font-size: 0.75rem; display: block; width: fit-content; margin: 0 auto 20px; }
+        }
+
+        .sprite-feature {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px 25px;
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .sprite-feature:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateX(10px);
+        }
+
+        .sprite-feature i { font-size: 1.5rem; color: #fbbf24; }
+        .sprite-feature span { font-weight: 700; font-size: 1rem; }
+
+        @media (max-width: 991px) {
+            .landscape-form {
+                grid-template-columns: 1fr;
+            }
+            .landscape-form .full-width {
+                grid-column: span 1;
+            }
+            .distributor-sprite-container { padding: 50px 30px; border-radius: 30px; margin: 0 10px; }
+            .distributor-content { text-align: center; }
+            .distributor-content p { margin: 0 auto 40px; }
+            .distributor-form-wrapper { padding: 30px 20px; margin-top: 30px; border-radius: 25px; }
+            .sprite-feature { justify-content: center; }
+            .sprite-feature:hover { transform: translateY(-5px); }
+        }
+
+        /* --- Campaign Gallery Section --- */
+        .campaign-gallery {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .gallery-sprite-container {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            border-radius: 50px;
+            padding: 80px 40px;
+            box-shadow: 0 40px 100px rgba(99, 102, 241, 0.1);
+            position: relative;
+            z-index: 1;
+        }
+
+        .gallery-sprite-container::before {
+            content: '';
+            position: absolute;
+            top: -100px; right: -100px;
+            width: 300px; height: 300px;
+            background: radial-gradient(circle, rgba(236, 72, 153, 0.1), transparent 70%);
+            z-index: -1;
+        }
+
+        .social-cta-box {
+            background: white;
+            border-radius: 20px;
+            padding: 12px 12px;
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+            margin-bottom: 45px;
+            border: 1px solid #f1f5f9;
+        }
+
+        .social-link-btn {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-weight: 800;
+            font-size: 0.85rem;
+            text-decoration: none !important;
+            padding: 12px 24px;
+            border-radius: 14px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .social-link-btn.insta { 
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            color: white; 
+            box-shadow: 0 10px 20px rgba(220, 39, 67, 0.2);
+        }
+        
+        .social-link-btn.fb { 
+            background: #1877f2; 
+            color: white; 
+            box-shadow: 0 10px 20px rgba(24, 119, 242, 0.2);
+        }
+
+        .social-link-btn:hover { 
+            transform: translateY(-5px) scale(1.05); 
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+        }
+
+        .stat-badge-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+            margin-top: 40px;
+            max-width: 900px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .stat-pill {
+            background: white;
+            padding: 18px 25px;
+            border-radius: 24px;
+            font-size: 0.95rem;
+            font-weight: 800;
+            color: var(--lapo-dark);
+            border: 1px solid rgba(0,0,0,0.04);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+            transition: all 0.4s ease;
+            text-align: center;
+        }
+
+        .stat-pill:hover {
+            transform: translateY(-8px);
+            background: linear-gradient(135deg, #ffffff 0%, #f4f7ff 100%);
+            border-color: var(--lapo-primary);
+            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.1);
+        }
+
+        .stat-pill i { 
+            font-size: 2rem; 
+            background: linear-gradient(135deg, var(--lapo-primary), var(--lapo-secondary));
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .gallery-category-pill {
+            display: inline-block;
+            padding: 8px 24px;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            color: white;
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.2);
+        }
+
+        .campaign-card {
+            background: white;
+            border-radius: 35px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.04);
+            transition: all 0.6s cubic-bezier(0.165, 0.84, 0.44, 1);
+            height: 100%;
+            border: 1px solid rgba(0,0,0,0.03);
+            position: relative;
+            z-index: 1;
+        }
+
+        .campaign-card:hover {
+            transform: translateY(-20px);
+            box-shadow: 0 40px 80px rgba(99, 102, 241, 0.12);
+        }
+
+        .campaign-image-wrapper {
+            position: relative;
+            height: 160px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(45deg, #f1f5f9 0%, #e2e8f0 100%);
+            transition: all 0.6s ease;
+        }
+
+        .campaign-image-wrapper i {
+            font-size: 4rem;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            -webkit-background-clip: text;
+            background-clip: text;
+            -webkit-text-fill-color: transparent;
+            transition: all 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            filter: drop-shadow(0 10px 15px rgba(99, 102, 241, 0.15));
+        }
+
+        .campaign-card:hover .campaign-image-wrapper i {
+            transform: scale(1.2) rotate(12deg);
+        }
+
+        .campaign-info {
+            padding: 35px;
+            background: white;
+        }
+
+        .campaign-info h4 {
+            font-weight: 800;
+            color: var(--lapo-dark);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            letter-spacing: -0.5px;
+        }
+
+        .campaign-info p {
+            color: #64748b;
+            font-size: 1rem;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .campaign-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 25px;
+            border-top: 1px solid #f1f5f9;
+        }
+
+        .campaign-location {
+            font-size: 0.9rem;
+            font-weight: 800;
+            color: #94a3b8;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .campaign-tag {
+            background: linear-gradient(135deg, #f1f5f9, #e2e8f0);
+            color: var(--lapo-dark);
+            padding: 6px 16px;
+            border-radius: 12px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+            transition: all 0.3s ease;
+        }
+        
+        .campaign-card:hover .campaign-tag {
+            background: var(--lapo-primary);
+            color: white;
+        }
+
+        @media (max-width: 991px) {
+            .campaign-gallery { padding: 80px 0; }
+            .gallery-sprite-container { padding: 60px 20px; border-radius: 30px; }
+            .stat-badge-grid { grid-template-columns: 1fr 1fr; }
+            .social-cta-box { flex-direction: column; width: 100%; padding: 15px; }
+            .social-link-btn { width: 100%; justify-content: center; }
+            .campaign-info { padding: 25px; }
+            .campaign-info h4 { font-size: 1.25rem; }
+        }
+
+        @media (max-width: 576px) {
+            .stat-badge-grid { grid-template-columns: 1fr; }
+            .campaign-gallery { padding: 50px 0; }
+            .gallery-sprite-container { padding: 40px 15px; border-radius: 25px; margin: 0 5px; }
+            .campaign-info p { font-size: 0.9rem; margin-bottom: 15px; }
+            .social-CTA-box { gap: 8px; }
+        }
+    </style>
+
+    <!-- CAMPAIGN SUCCESS SECTION -->
+    <section id="campaign-gallery" class="campaign-gallery" style="padding: 120px 0; background: #fff; position: relative; overflow: hidden;">
+        <!-- Animated Background Elements -->
+        <div style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.03; pointer-events: none;">
+            <div style="position: absolute; top: 10%; left: 10%; width: 300px; height: 300px; background: var(--lapo-primary); filter: blur(100px); border-radius: 50%;"></div>
+            <div style="position: absolute; bottom: 10%; right: 10%; width: 300px; height: 300px; background: var(--lapo-secondary); filter: blur(100px); border-radius: 50%;"></div>
+        </div>
+
+        <div class="container" style="position: relative; z-index: 2;">
+            <div style="background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(248,250,252,0.8) 100%); padding: 80px 40px; border-radius: 50px; border: 1px solid rgba(255,255,255,0.5); box-shadow: 0 40px 100px rgba(0,0,0,0.05); backdrop-filter: blur(20px);">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-7">
+                        <h2 style="font-size: 4rem; font-weight: 900; line-height: 1; color: var(--lapo-dark); letter-spacing: -2px; margin-bottom: 25px;">
+                            Campaign <span style="background: linear-gradient(135deg, #6366f1, #ec4899); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Gallery</span>
+                        </h2>
+                        <p style="font-size: 1.25rem; color: #64748b; line-height: 1.6; margin-bottom: 40px; max-width: 600px;">
+                            Explore our real-world campaign success. Visit our social media to see the impact of our tools in action.
+                        </p>
+                        
+                        <div class="d-flex flex-wrap gap-4">
+                            <a href="#" style="background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: #fff; padding: 18px 35px; border-radius: 20px; font-weight: 800; text-decoration: none; display: flex; align-items: center; gap: 12px; transition: all 0.3s ease; box-shadow: 0 15px 30px rgba(220, 39, 67, 0.3);" onmouseover="this.style.transform='translateY(-5px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(220, 39, 67, 0.4)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 15px 30px rgba(220, 39, 67, 0.3)';">
+                                <i class="fa-brands fa-instagram" style="font-size: 1.5rem;"></i>
+                                <span>Instagram Highlights</span>
+                            </a>
+                            <a href="#" style="background: #1877F2; color: #fff; padding: 18px 35px; border-radius: 20px; font-weight: 800; text-decoration: none; display: flex; align-items: center; gap: 12px; transition: all 0.3s ease; box-shadow: 0 15px 30px rgba(24, 119, 242, 0.3);" onmouseover="this.style.transform='translateY(-5px) scale(1.05)'; this.style.boxShadow='0 20px 40px rgba(24, 119, 242, 0.4)';" onmouseout="this.style.transform='translateY(0) scale(1)'; this.style.boxShadow='0 15px 30px rgba(24, 119, 242, 0.3)';">
+                                <i class="fa-brands fa-facebook" style="font-size: 1.5rem;"></i>
+                                <span>Facebook Community</span>
+                            </a>
+                        </div>
+
+                        <div style="display: flex; flex-wrap: wrap; gap: 15px; margin-top: 30px;">
+                            <div style="background: rgba(99, 102, 241, 0.1); padding: 10px 20px; border-radius: 100px; color: var(--lapo-primary); font-weight: 700; font-size: 0.9rem; border: 1px solid rgba(99, 102, 241, 0.2);"><i class="fa-solid fa-users-viewfinder me-2"></i> Rally Engagement</div>
+                            <div style="background: rgba(236, 72, 153, 0.1); padding: 10px 20px; border-radius: 100px; color: var(--lapo-secondary); font-weight: 700; font-size: 0.9rem; border: 1px solid rgba(236, 72, 153, 0.2);"><i class="fa-solid fa-heart-pulse me-2"></i> Health ATM Impact</div>
+                            <div style="background: rgba(245, 158, 11, 0.1); padding: 10px 20px; border-radius: 100px; color: var(--lapo-accent); font-weight: 700; font-size: 0.9rem; border: 1px solid rgba(245, 158, 11, 0.2);"><i class="fa-solid fa-mug-hot me-2"></i> Coffee Booth Buzz</div>
+                            <div style="background: rgba(16, 185, 129, 0.1); padding: 10px 20px; border-radius: 100px; color: #10b981; font-weight: 700; font-size: 0.9rem; border: 1px solid rgba(16, 185, 129, 0.2);"><i class="fa-solid fa-bolt me-2"></i> AI Video Reach</div>
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div style="position: relative;">
+                            <!-- Decorative 3D Elements -->
+                            <div style="width: 100%; height: 350px; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(236, 72, 153, 0.1)); border-radius: 40px; display: flex; align-items: center; justify-content: center; position: relative;">
+                                <div style="font-size: 8rem; color: var(--lapo-primary); opacity: 0.2; animation: float 6s infinite ease-in-out;"><i class="fa-solid fa-photo-film"></i></div>
+                                <div style="position: absolute; top: -20px; right: -20px; background: #fff; padding: 25px; border-radius: 25px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); transform: rotate(10deg);">
+                                    <div style="width: 50px; height: 50px; background: #FF0000; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.2rem;"><i class="fa-solid fa-play"></i></div>
+                                </div>
+                                <div style="position: absolute; bottom: -20px; left: -20px; background: #fff; padding: 25px; border-radius: 25px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); transform: rotate(-5deg);">
+                                    <div style="width: 50px; height: 50px; background: #1DA1F2; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.2rem;"><i class="fa-solid fa-camera"></i></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GET IN TOUCH FORM SECTION -->
+    <section class="get-in-touch-form uiux-gradient-bg" style="padding: 100px 0; position: relative; overflow: hidden;">
+        <div class="container">
+            <div class="text-center mb-5 uiux-float">
+                <span class="badge px-3 py-2 rounded-pill mb-3 uiux-pulse" style="background: rgba(99, 102, 241, 0.1); color: #6366f1; font-weight: 700;">Contact Us</span>
+                <h2 class="display-5 fw-800 mb-0" style="color: #0F172A; letter-spacing: -1px;">Get in <span class="uiux-gradient-text" style="background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Touch</span></h2>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="p-5 rounded-5 uiux-card shadow-4d border-0 hover-lift">
+                        <form class="row g-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-700 small text-uppercase" style="letter-spacing: 1px; color: #64748b;">Full Name</label>
+                                <input type="text" class="form-control p-3 rounded-3" placeholder="Enter Full Name" style="background: #f1f5f9; border: 1px solid #e2e8f0; font-weight: 500;">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-700 small text-uppercase" style="letter-spacing: 1px; color: #64748b;">Phone No</label>
+                                <input type="tel" class="form-control p-3 rounded-3" placeholder="Enter Phone No" style="background: #f1f5f9; border: 1px solid #e2e8f0; font-weight: 500;">
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-700 small text-uppercase" style="letter-spacing: 1px; color: #64748b;">Your Message</label>
+                                <textarea class="form-control p-3 rounded-3" rows="4" placeholder="Your Message" style="background: #f1f5f9; border: 1px solid #e2e8f0; font-weight: 500;"></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn w-100 py-3 rounded-3 fw-800 text-white shadow-lg uiux-pulse" style="background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%); border: none; letter-spacing: 1px;">SEND MESSAGE</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact-section" style="padding: 100px 0; background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%); position: relative; overflow: hidden;">
+        <!-- Decorative Background Blobs -->
+        <div style="position: absolute; top: -10%; left: -5%; width: 300px; height: 300px; background: rgba(99, 102, 241, 0.1); filter: blur(80px); border-radius: 50%; z-index: 0;"></div>
+        <div style="position: absolute; bottom: -10%; right: -5%; width: 300px; height: 300px; background: rgba(236, 72, 153, 0.1); filter: blur(80px); border-radius: 50%; z-index: 0;"></div>
+
+        <div class="container" style="position: relative; z-index: 1;">
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-11">
+                    <div style="background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(10px); padding: 50px; border-radius: 40px; border: 1px solid rgba(0,0,0,0.05); box-shadow: 0 40px 80px rgba(0,0,0,0.1);">
+                        <div class="row g-5 align-items-center">
+                            <div class="col-md-5">
+                                <h2 class="fw-800 mb-5" style="color: var(--lapo-dark); font-size: 3rem; letter-spacing: -1px;">Let's <span style="background: linear-gradient(90deg, #6366f1, #ec4899); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;">Connect</span></h2>
+                                
+                                <div class="p-4 mb-4" style="background: #fff; border-radius: 20px; box-shadow: 0 10px 30px rgba(99, 102, 241, 0.1); border-left: 6px solid #6366f1; transition: transform 0.3s ease;">
+                                    <h6 class="fw-800 text-uppercase small text-muted mb-3" style="letter-spacing: 2px;">HQ Location</h6>
+                                    <div class="d-flex align-items-center gap-3">
+                                        <div style="width: 50px; height: 50px; background: #6366f1; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #fff;">
+                                            <i class="fa-solid fa-location-dot fs-5"></i>
+                                        </div>
+                                        <div>
+                                            <h5 class="mb-0 fw-700">Pune, MH</h5>
+                                            <p class="mb-0 opacity-75">Maharashtra, India</p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                <!-- Direct Call -->
+                <div class="p-4 mb-4 contact-card-responsive" style="background: #fff; border-radius: 20px; box-shadow: 0 10px 30px rgba(236, 72, 153, 0.1); border-left: 6px solid #ec4899; transition: transform 0.3s ease;">
+                    <h6 class="fw-800 text-uppercase small text-muted mb-3" style="letter-spacing: 2px;">Direct Call</h6>
+                    <div class="d-flex align-items-center gap-3">
+                        <div style="width: 50px; height: 50px; background: #ec4899; border-radius: 12px; display: flex; flex-shrink: 0; align-items: center; justify-content: center; color: #fff;">
+                            <i class="fa-solid fa-phone fs-5"></i>
+                        </div>
+                        <div>
+                            <h5 class="mb-0 fw-700" style="font-size: clamp(1rem, 4vw, 1.25rem);">+91-9746263653</h5>
+                            <p class="mb-0 opacity-75">Available 24/7</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Email Support -->
+                <div class="p-4 contact-card-responsive" style="background: #fff; border-radius: 20px; box-shadow: 0 10px 30px rgba(245, 158, 11, 0.1); border-left: 6px solid #f59e0b; transition: transform 0.3s ease;">
+                    <h6 class="fw-800 text-uppercase small text-muted mb-3" style="letter-spacing: 2px;">Email Support</h6>
+                    <div class="d-flex align-items-center gap-3">
+                        <div style="width: 50px; height: 50px; background: #f59e0b; border-radius: 12px; display: flex; flex-shrink: 0; align-items: center; justify-content: center; color: #fff;">
+                            <i class="fa-solid fa-envelope fs-5"></i>
+                        </div>
+                        <div style="min-width: 0; overflow: hidden;">
+                            <h5 class="mb-0 fw-700" style="font-size: clamp(0.9rem, 3.5vw, 1.2rem); word-break: break-all;">contact@lapoelection.com</h5>
+                            <p class="mb-0 opacity-75">Instant Reply</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-5">
+                <div style="position: relative;">
+                    <div class="map-container-responsive" style="width: 100%; height: 450px; border-radius: 30px; overflow: hidden; border: 1px solid #e2e8f0;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.333333333333!2d73.8567!3d18.5204!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c06fa5b4408d%3A0xa59c4038a8e1b10b!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1712123456789!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    @media (max-width: 768px) {
+        .contact-card-responsive {
+            padding: 20px 15px !important;
+        }
+        .map-container-responsive {
+            height: 300px !important;
+            margin-top: 20px;
+        }
+    }
+</style>
+
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer-section" style="background: #ffffff; color: #1e293b; padding: 60px 0 40px; position: relative; border-top: 1px solid #f1f5f9;">
+        <style>
+            .simple-footer-link {
+                color: #64748b;
+                text-decoration: none;
+                transition: all 0.3s ease;
+                font-weight: 500;
+                display: inline-block;
+            }
+            .simple-footer-link:hover {
+                color: #6366f1;
+                transform: translateY(-2px);
+            }
+            .social-circle {
+                width: 44px;
+                height: 44px;
+                border-radius: 50%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                background: #f8fafc;
+                color: #6366f1;
+                transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+                border: 1px solid #e2e8f0;
+            }
+            .social-circle:hover {
+                background: #6366f1;
+                color: #fff;
+                transform: scale(1.1) rotate(8deg);
+                box-shadow: 0 10px 15px -3px rgba(99, 102, 241, 0.3);
+            }
+            .footer-card-simple {
+                padding: 24px;
+                border-radius: 20px;
+                background: #f8fafc;
+                border: 1px solid #f1f5f9;
+                transition: all 0.3s ease;
+            }
+            .footer-card-simple:hover {
+                background: #ffffff;
+                border-color: #6366f1;
+                box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.05);
+            }
+            .gradient-pill {
+                background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+                padding: 4px 12px;
+                border-radius: 50px;
+                color: white;
+                font-size: 0.75rem;
+                font-weight: 700;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+            @media (max-width: 991px) {
+                .footer-section { padding: 40px 0 20px !important; }
+                .footer-card-simple { margin-top: 20px; }
+            }
+        </style>
+
+        <div class="container">
+            <div class="row g-5">
+                <!-- Brand Info -->
+                <div class="col-lg-4">
+                    <div class="mb-4">
+                        <h2 class="fw-800 mb-0 d-flex align-items-center">
+                            <span style="font-size: 1.7rem; color: #0f172a;">Lapo <span style="color: #6366f1;">Election</span></span>
+                        </h2>
+                    </div>
+                    <p style="color: #64748b; font-size: 1.05rem; line-height: 1.7; margin-bottom: 2rem;">
+                        Modernizing political campaigns with intuitive technology and data-driven insights. 
+                        Simple tools for complex democratic challenges.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="social-circle"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="social-circle"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="social-circle"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-circle"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+
+                <!-- Sitemap -->
+                <div class="col-lg-2 col-6">
+                    <h6 class="fw-800 mb-4 text-uppercase" style="letter-spacing: 1px; color: #0f172a; font-size: 0.85rem;">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="#about" class="simple-footer-link">About</a></li>
+                        <li class="mb-2"><a href="#products" class="simple-footer-link">Products</a></li>
+                        <li class="mb-2"><a href="#partner-hub" class="simple-footer-link">Distributor</a></li>
+                        <li class="mb-2"><a href="#campaign-gallery" class="simple-footer-link">Gallery</a></li>
+                        <li class="mb-2"><a href="#contact" class="simple-footer-link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Quick Help -->
+                <div class="col-lg-2 col-6">
+                </div>
+
+                <!-- Contact & Location Box -->
+                <div class="col-lg-4 col-12 mt-4 mt-lg-0">
+                    <div class="footer-card-simple">
+                        <div class="mb-3"><span class="gradient-pill">Contact & Location</span></div>
+                        <h5 class="fw-700 mb-1" style="color: #0f172a;">Pune HQ</h5>
+                        <p class="small mb-4" style="color: #94a3b8;">Pune, Maharashtra, India</p>
+                        
+                        <div class="d-flex align-items-center gap-3 mb-3">
+                            <i class="fa-solid fa-phone text-primary"></i>
+                            <span class="fw-600" style="color: #334155;">+91-9746263653</span>
+                        </div>
+                        <div class="d-flex align-items-center gap-3" style="min-width: 0;">
+                            <i class="fa-solid fa-envelope text-danger" style="flex-shrink: 0;"></i>
+                            <span class="fw-600" style="color: #334155; overflow-wrap: break-word; word-wrap: break-word; min-width: 0; font-size: clamp(0.85rem, 3.5vw, 1rem);">contact@lapoelection.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="mt-5 mb-4" style="border-color: #f1f5f9; opacity: 1;">
+
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 small" style="color: #94a3b8;">&copy; 2026 <strong>Lapo Election</strong>. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-2 mt-md-0">
+                    <p class="mb-0 small" style="color: #94a3b8;">Designed by <span style="color: #0f172a; font-weight: 700;">SUHAIM SOFT</span></p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS + Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // Change Navbar appearance on scroll
+        window.addEventListener('scroll', function() {
+            const nav = document.getElementById('mainNav');
+            if (nav) {
+                if (window.scrollY > 50) {
+                    nav.classList.add('scrolled');
+                } else {
+                    nav.classList.remove('scrolled');
+                }
+            }
+        });
+
+        // Searchable District Dropdown Logic
+        // Fix: Added null checks to prevent TypeError
+        const searchInput = document.getElementById('districtSearch');
+        const districtList = document.getElementById('districtList');
+        const options = document.querySelectorAll('.district-option');
+        const hiddenInput = document.getElementById('selectedDistrict');
+
+        if (searchInput && districtList) {
+            searchInput.addEventListener('focus', () => {
+                districtList.classList.add('show');
+            });
+            
+            searchInput.addEventListener('input', (e) => {
+                const term = e.target.value.toLowerCase();
+                let hasResults = false;
+                options.forEach(opt => {
+                    const text = opt.innerText.toLowerCase();
+                    const isMatch = text.includes(term);
+                    opt.style.display = isMatch ? 'block' : 'none';
+                    if (isMatch) hasResults = true;
+                });
+                const noResults = districtList.querySelector('.no-results');
+                if (noResults) noResults.style.display = hasResults ? 'none' : 'block';
+            });
+
+            document.addEventListener('click', (e) => {
+                if (districtList && !e.target.closest('.search-dropdown-wrapper')) {
+                    districtList.classList.remove('show');
+                }
+            });
+
+            if (options) {
+                options.forEach(opt => {
+                    opt.addEventListener('click', () => {
+                        const val = opt.innerText;
+                        if (searchInput) searchInput.value = val;
+                        if (hiddenInput) hiddenInput.value = val;
+                        if (districtList) districtList.classList.remove('show');
+                    });
+                });
+            }
+        }
+
+        // Partner Form Search Logic
+        const partnerSearchInput = document.getElementById('partnerDistrictSearch');
+        const partnerDistrictList = document.getElementById('partnerDistrictList');
+        // Select options specifically inside partner list to avoid conflict
+        let partnerOptions = [];
+        if (partnerDistrictList) {
+            partnerOptions = partnerDistrictList.querySelectorAll('.district-option');
+        }
+
+        if (partnerSearchInput && partnerDistrictList) {
+            partnerSearchInput.addEventListener('focus', () => {
+                partnerDistrictList.classList.add('show');
+            });
+
+            partnerSearchInput.addEventListener('input', (e) => {
+                const term = e.target.value.toLowerCase();
+                let hasResults = false;
+                partnerOptions.forEach(opt => {
+                    const text = opt.innerText.toLowerCase();
+                    const isMatch = text.includes(term);
+                    opt.style.display = isMatch ? 'block' : 'none';
+                    if (isMatch) hasResults = true;
+                });
+                const noResults = partnerDistrictList.querySelector('.no-results');
+                if (noResults) noResults.style.display = hasResults ? 'none' : 'block';
+            });
+
+            document.addEventListener('click', (e) => {
+                if (partnerDistrictList && !e.target.closest('.search-district-wrapper')) {
+                    partnerDistrictList.classList.remove('show');
+                }
+            });
+
+            if (partnerOptions) {
+                partnerOptions.forEach(opt => {
+                    opt.addEventListener('click', () => {
+                        if (partnerSearchInput) {
+                            partnerSearchInput.value = opt.innerText;
+                        }
+                        if (partnerDistrictList) {
+                            partnerDistrictList.classList.remove('show');
+                        }
+                    });
+                });
+            }
+        }
+
+        // Auto-close navbar on click (Mobile)
+        document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const navbarCollapse = document.getElementById('navbarNav');
+                if (navbarCollapse) {
+                    const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
+                    if (bsCollapse) {
+                        bsCollapse.hide();
+                    }
+                }
+            });
+        });
+    </script>
+
+    <!-- WhatsApp Floating Popup -->
+    <div id="whatsapp-popup" class="whatsapp-popup">
+        <div class="whatsapp-header" style="background: linear-gradient(135deg, #6366f1, #ec4899); padding: 25px; color: white; display: flex; justify-content: space-between; align-items: center;">
+            <div class="d-flex align-items-center gap-3">
+                <div style="width: 45px; height: 45px; background: rgba(255,255,255,0.2); border-radius: 12px; display: flex; align-items: center; justify-content: center; backdrop-filter: blur(10px);">
+                    <i class="fa-solid fa-headset fs-4"></i>
+                </div>
+                <div>
+                    <span class="fw-800 d-block" style="font-size: 1.1rem; line-height: 1.2;">Support Chat</span>
+                    <small class="opacity-75 fw-600">Always active</small>
+                </div>
+            </div>
+            <button onclick="toggleWhatsApp()" class="border-0 bg-transparent text-white fs-2" style="line-height: 1;">&times;</button>
+        </div>
+        <div class="whatsapp-body" style="padding: 30px; background: white;">
+            <p class="mb-2 fw-800" style="color: #0f172a; font-size: 1.2rem;">Welcome to Lapo!</p>
+            <p class="text-secondary mb-4" style="font-size: 0.95rem; line-height: 1.6;">Have a question? Our team is here to help you win. Chat with us on WhatsApp:</p>
+            <a href="https://wa.me/919746263653" target="_blank" class="whatsapp-btn" style="display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #6366f1, #ec4899); color: white; text-decoration: none; padding: 15px; border-radius: 15px; font-weight: 800; box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);">
+                <i class="fa-solid fa-comments me-2 fs-5"></i>
+                Start Support
+            </a>
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <button onclick="toggleWhatsApp()" class="whatsapp-float-btn shadow-lg">
+        <i class="fa-solid fa-headset"></i>
+    </button>
+
+    <!-- Back to Top Button -->
+    <button onclick="scrollToTop()" id="backToTop" class="back-to-top-btn" title="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <style>
+        .back-to-top-btn {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #6366f1, #ec4899);
+            color: white;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+            border: 2px solid rgba(255,255,255,0.2);
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 25px rgba(99, 102, 241, 0.3);
+        }
+
+        .back-to-top-btn.show {
+            opacity: 1;
+            visibility: visible;
+            bottom: 30px;
+        }
+
+        .back-to-top-btn:hover {
+            background: linear-gradient(135deg, #ec4899, #6366f1);
+            transform: translateY(-8px) scale(1.1);
+            color: white;
+            box-shadow: 0 15px 35px rgba(236, 72, 153, 0.4);
+        }
+
+        .whatsapp-float-btn {
+            position: fixed; bottom: 30px; right: 30px; width: 65px; height: 65px;
+            background: linear-gradient(135deg, #6366f1, #ec4899); color: white; border-radius: 20px; text-align: center; font-size: 32px;
+            box-shadow: 0 15px 35px rgba(99, 102, 241, 0.4); z-index: 1000; border: none;
+            display: flex; align-items: center; justify-content: center;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            animation: wappPulse 2s infinite;
+        }
+
+        @keyframes wappPulse {
+            0% { transform: scale(1); box-shadow: 0 15px 35px rgba(99, 102, 241, 0.4); }
+            50% { transform: scale(1.05); box-shadow: 0 15px 45px rgba(236, 72, 153, 0.5); }
+            100% { transform: scale(1); box-shadow: 0 15px 35px rgba(99, 102, 241, 0.4); }
+        }
+
+        .whatsapp-float-btn:hover { transform: translateY(-8px) rotate(8deg); }
+
+        .whatsapp-popup {
+            position: fixed; bottom: 110px; right: 30px; width: 340px;
+            background: white; border-radius: 30px; box-shadow: 0 25px 60px rgba(0,0,0,0.18);
+            z-index: 1000; overflow: hidden; display: none; transform-origin: bottom right;
+            animation: popupBounce 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        @keyframes popupBounce {
+            from { opacity: 0; transform: translateY(30px) scale(0.8); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        .whatsapp-btn:hover { transform: translateY(-3px); box-shadow: 0 15px 30px rgba(236, 72, 153, 0.4); color: white; }
+
+        .whatsapp-popup.show { display: block; }
+    </style>
+
+    <script>
+        // Back to Top functionality
+        const backToTopBtn = document.getElementById('backToTop');
+        
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                backToTopBtn.classList.add('show');
+            } else {
+                backToTopBtn.classList.remove('show');
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        function toggleWhatsApp() {
+            const popup = document.getElementById('whatsapp-popup');
+            popup.classList.toggle('show');
+        }
+
+        // PWA Service Worker Registration
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('pwa/sw.js', { scope: '/' })
+                    .then(registration => {
+                        console.log('SW registered: ', registration);
+                    })
+                    .catch(registrationError => {
+                        console.log('SW registration failed: ', registrationError);
+                    });
+            });
+        }
+
+        // District Search Logic
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('partnerDistrictSearch');
+            const districtList = document.getElementById('partnerDistrictList');
+            const options = districtList.querySelectorAll('.district-option');
+            const noResults = districtList.querySelector('.no-results');
+
+            if (searchInput && districtList) {
+                searchInput.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    districtList.classList.add('show');
+                });
+
+                searchInput.addEventListener('input', function() {
+                    const filter = this.value.toLowerCase();
+                    let hasMatches = false;
+
+                    options.forEach(option => {
+                        const text = option.textContent.toLowerCase();
+                        if (text.includes(filter)) {
+                            option.style.display = 'block';
+                            hasMatches = true;
+                        } else {
+                            option.style.display = 'none';
+                        }
+                    });
+
+                    noResults.style.display = hasMatches ? 'none' : 'block';
+                    districtList.classList.add('show');
+                });
+
+                options.forEach(option => {
+                    option.addEventListener('click', function() {
+                        searchInput.value = this.textContent;
+                        districtList.classList.remove('show');
+                    });
+                });
+
+                document.addEventListener('click', function() {
+                    districtList.classList.remove('show');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
